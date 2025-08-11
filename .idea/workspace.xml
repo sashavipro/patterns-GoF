@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c1725a39-337c-4c0e-9168-8e416199b365" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/patterns_GoF.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Chain_of_Responsibility/Chain_of_Responsibility.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Chain_of_Responsibility/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Command/Command.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Command/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Iterator/Iterator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Iterator/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Mediator/Mediator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Mediator/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Memento/Memento.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Memento/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Observer/Observer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Observer/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/State/State.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/State/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Strategy/Strategy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Strategy/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Template_Method/Template_Method.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Template_Method/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Visitor/Visitor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Behavioral Patterns/Visitor/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Abstract_Factory/Abstract_Factory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Abstract_Factory/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Builder/Builder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Builder/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Factory_Method/Factory_Method.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Factory_Method/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Prototype/Prototype.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Prototype/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Singleton/Singleton.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Creational patterns/Singleton/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Adapter/Adapter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Adapter/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Bridge/Bridge.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Bridge/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Composite/Composite.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Composite/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Decorator/Decorator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Decorator/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Facade/Facade.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Facade/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Flyweight/Flyweight.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Flyweight/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Proxy/Proxy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Structural Patterns/Proxy/__init__.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="30y4SWBkE3MT47vLdNa66rAd3Uf" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.Abstract_Factory.executor": "Run",
+    "Python.Adapter.executor": "Run",
+    "Python.Bridge.executor": "Run",
+    "Python.Builder.executor": "Run",
+    "Python.Chain_of_Responsibility.executor": "Run",
+    "Python.Command.executor": "Run",
+    "Python.Composite.executor": "Run",
+    "Python.Decorator.executor": "Run",
+    "Python.Facade.executor": "Run",
+    "Python.Factory_Method (1).executor": "Run",
+    "Python.Factory_Method.executor": "Run",
+    "Python.Flyweight.executor": "Run",
+    "Python.Iterator.executor": "Run",
+    "Python.Mediator.executor": "Run",
+    "Python.Memento.executor": "Run",
+    "Python.Observer.executor": "Run",
+    "Python.Prototype.executor": "Run",
+    "Python.Proxy.executor": "Run",
+    "Python.Singleton.executor": "Run",
+    "Python.State.executor": "Run",
+    "Python.Strategy.executor": "Run",
+    "Python.Template_Method.executor": "Run",
+    "Python.Visitor.executor": "Run",
+    "Python.__init__.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.sassa.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Sasha\PycharmProjects\patterns_GoF\Creational patterns\Factory_Method" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.Visitor">
+    <configuration name="Observer" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="patterns_GoF" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Behavioral Patterns/Observer" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Behavioral Patterns/Observer/Observer.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="State" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="patterns_GoF" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Behavioral Patterns/State" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Behavioral Patterns/State/State.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Strategy" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="patterns_GoF" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Behavioral Patterns/Strategy" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Behavioral Patterns/Strategy/Strategy.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Template_Method" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="patterns_GoF" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Behavioral Patterns/Template_Method" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Behavioral Patterns/Template_Method/Template_Method.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Visitor" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="patterns_GoF" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Behavioral Patterns/Visitor" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Behavioral Patterns/Visitor/Visitor.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="patterns_GoF" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.Visitor" />
+        <item itemvalue="Python.Template_Method" />
+        <item itemvalue="Python.Strategy" />
+        <item itemvalue="Python.State" />
+        <item itemvalue="Python.Observer" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-0b3e54e931b4-JavaScript-PY-241.19416.19" />
+        <option value="bundled-python-sdk-337b0a7a993a-2767605e8bc2-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-241.19416.19" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c1725a39-337c-4c0e-9168-8e416199b365" name="Changes" comment="" />
+      <created>1754586478928</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754586478928</updated>
+      <workItem from="1754586480285" duration="2021000" />
+      <workItem from="1754636003909" duration="23165000" />
+      <workItem from="1754666923374" duration="518000" />
+      <workItem from="1754727888053" duration="2192000" />
+      <workItem from="1754747892368" duration="832000" />
+      <workItem from="1754752448600" duration="442000" />
+      <workItem from="1754809589116" duration="3334000" />
+      <workItem from="1754845241949" duration="3338000" />
+      <workItem from="1754895437320" duration="2563000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/patterns_GoF$Bridge.coverage" NAME="Bridge Coverage Results" MODIFIED="1754658971837" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Structural Patterns/Bridge" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$__init__.coverage" NAME="__init__ Coverage Results" MODIFIED="1754588126438" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Creational patterns/Abstract_Factory" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Iterator.coverage" NAME="Iterator Coverage Results" MODIFIED="1754812237420" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/Iterator" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Template_Method.coverage" NAME="Template_Method Coverage Results" MODIFIED="1754897208190" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/Template_Method" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$sassa.coverage" NAME="sassa Coverage Results" MODIFIED="1754588397033" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/sas" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Facade.coverage" NAME="Facade Coverage Results" MODIFIED="1754728005098" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Structural Patterns/Facade" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Memento.coverage" NAME="Memento Coverage Results" MODIFIED="1754845731504" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/Memento" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Singleton.coverage" NAME="Singleton Coverage Results" MODIFIED="1754650297028" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Creational patterns/Singleton" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Adapter.coverage" NAME="Adapter Coverage Results" MODIFIED="1754658094991" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Structural Patterns/Adapter" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Decorator.coverage" NAME="Decorator Coverage Results" MODIFIED="1754665817046" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Structural Patterns/Decorator" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Prototype.coverage" NAME="Prototype Coverage Results" MODIFIED="1754648960852" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Creational patterns/Prototype" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Abstract_Factory.coverage" NAME="Abstract_Factory Coverage Results" MODIFIED="1754644926722" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Creational patterns/Abstract_Factory" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Factory_Method__1_.coverage" NAME="Factory_Method (1) Coverage Results" MODIFIED="1754644865156" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Creational patterns/Factory_Method" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Observer.coverage" NAME="Observer Coverage Results" MODIFIED="1754847913100" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/Observer" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Composite.coverage" NAME="Composite Coverage Results" MODIFIED="1754661000418" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Structural Patterns/Composite" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Visitor.coverage" NAME="Visitor Coverage Results" MODIFIED="1754897689566" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/Visitor" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$main.coverage" NAME="main Coverage Results" MODIFIED="1754587232759" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Mediator.coverage" NAME="Mediator Coverage Results" MODIFIED="1754812929896" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/Mediator" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Builder.coverage" NAME="Builder Coverage Results" MODIFIED="1754639801413" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Creational patterns/Builder" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Proxy.coverage" NAME="Proxy Coverage Results" MODIFIED="1754729342381" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Structural Patterns/Proxy" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Command.coverage" NAME="Command Coverage Results" MODIFIED="1754811476347" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/Command" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Chain_of_Responsibility.coverage" NAME="Chain_of_Responsibility Coverage Results" MODIFIED="1754809903912" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/Chain_of_Responsibility" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Flyweight.coverage" NAME="Flyweight Coverage Results" MODIFIED="1754728755420" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Structural Patterns/Flyweight" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Factory_Method.coverage" NAME="Factory_Method Coverage Results" MODIFIED="1754587405802" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Creational patterns/Abstract_Factory" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$Strategy.coverage" NAME="Strategy Coverage Results" MODIFIED="1754896716706" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/Strategy" />
+    <SUITE FILE_PATH="coverage/patterns_GoF$State.coverage" NAME="State Coverage Results" MODIFIED="1754895639974" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Behavioral Patterns/State" />
+  </component>
+</project>
